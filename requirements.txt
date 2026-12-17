@@ -1,0 +1,11 @@
+numpy
+scipy
+scikit-learn
+pandas
+openpyxl
+matplotlib
+# Solo si vas a usar el método UMAP:
+umap-learn
+# Además necesitas ffmpeg (no es un paquete de pip) para generar videos:
+#   Windows: https://www.gyan.dev/ffmpeg/builds/  (descomprimir; luego indicar la ruta de ffmpeg.exe en la GUI, pestaña 4)
+#   Linux:   sudo apt install ffmpeg      macOS: brew install ffmpeg
